@@ -1,0 +1,629 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #fffaf0;
+    color: #123b4b;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* NAVIGATION */
+
+.menu-nav {
+    height: 78px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffaf0;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 3px 15px #073b5010;
+}
+
+.brand {
+    font-size: 23px;
+    font-weight: 900;
+    color: #073b50;
+}
+
+.menu-nav nav {
+    display: flex;
+    gap: 24px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.menu-nav nav a:hover { color: #ed7842; }
+
+.nav-market {
+    background: #ed7842;
+    color: white;
+    padding: 10px 19px;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* MENU HERO */
+
+.menu-hero {
+    min-height: 390px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 75px 15px 100px;
+    color: white;
+    background: linear-gradient(150deg, #0c667c, #1598aa 65%, #55c5c1);
+}
+
+.menu-hero > span {
+    display: inline-block;
+    background: #ffffff24;
+    border: 1px solid #ffffff40;
+    border-radius: 30px;
+    padding: 7px 18px;
+    font-size: 14px;
+}
+
+.menu-hero h1 {
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.5;
+    margin: 12px 0;
+    font-weight: 900;
+}
+
+.menu-hero h1 strong { color: #ffca78; }
+
+.menu-hero p { color: #e0f6f4; }
+
+.market-button {
+    display: inline-block;
+    margin-top: 23px;
+    background: #f18a4d;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 900;
+    transition: .3s;
+}
+
+.market-button:hover {
+    background: #d96535;
+    transform: translateY(-3px);
+}
+
+.hero-bubbles {
+    position: absolute;
+    top: 40px;
+    left: 8%;
+    font-size: 30px;
+    opacity: .35;
+}
+
+.hero-wave {
+    position: absolute;
+    width: 120%;
+    height: 75px;
+    bottom: -40px;
+    right: -10%;
+    background: #fffaf0;
+    border-radius: 50% 50% 0 0;
+}
+
+/* MARKET */
+
+.market {
+    padding: 70px 6%;
+    background: #fffaf0;
+}
+
+.market-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.market-title > span,
+.section-heading > span {
+    color: #ed7842;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.market-title h2,
+.section-heading h2 {
+    color: #073b50;
+    font-size: 36px;
+    font-weight: 900;
+    margin: 8px 0;
+}
+
+.market-title p,
+.section-heading p {
+    color: #789098;
+    font-size: 15px;
+}
+
+/* MARKET ILLUSTRATION */
+
+.market-scene {
+    max-width: 1150px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 25px;
+    background: #bce9e6;
+    border: 7px solid white;
+    box-shadow: 0 12px 35px #073b5018;
+}
+
+.market-sky {
+    height: 150px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(#9bdeea, #d0eee0);
+}
+
+.market-sun {
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #ffd078;
+    top: 25px;
+    right: 15%;
+    box-shadow: 0 0 0 13px #ffd07830;
+}
+
+.market-cloud {
+    position: absolute;
+    width: 95px;
+    height: 25px;
+    border-radius: 30px;
+    background: #fff;
+}
+
+.market-cloud::before,
+.market-cloud::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: inherit;
+}
+
+.market-cloud::before {
+    width: 40px;
+    height: 40px;
+    top: -20px;
+    right: 20px;
+}
+
+.market-cloud::after {
+    width: 30px;
+    height: 30px;
+    top: -12px;
+    left: 15px;
+}
+
+.cloud-a { top: 65px; left: 15%; }
+.cloud-b { top: 35px; left: 55%; transform: scale(.7); }
+
+.market-boat {
+    position: absolute;
+    left: 35%;
+    bottom: 5px;
+    font-size: 70px;
+    transform: rotate(-5deg);
+}
+
+.market-sign {
+    text-align: center;
+    background: #a65d36;
+    color: #fff2cb;
+    font-size: 23px;
+    font-weight: 900;
+    padding: 15px;
+    border-top: 7px solid #d58b52;
+    border-bottom: 7px solid #81482e;
+}
+
+.market-stalls {
+    background:
+        linear-gradient(180deg, #e9c48b 0%, #d8ae75 100%);
+    padding: 25px 25px 0;
+}
+
+.stall-decoration {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.fish-crates {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.fish-card {
+    background: #f4e5c4;
+    border: 5px solid #99643e;
+    border-radius: 9px;
+    box-shadow: 0 6px 0 #72492f;
+    padding: 17px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: .25s;
+    position: relative;
+    color: #543a29;
+}
+
+.fish-card:hover {
+    transform: translateY(-7px);
+    background: #fff3d7;
+}
+
+.fish-card.selected {
+    border-color: #078c80;
+    background: #dcf7e8;
+    transform: translateY(-4px);
+}
+
+.fish-emoji {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 9px;
+    filter: drop-shadow(0 4px 2px #65482b25);
+}
+
+.fish-card h3 {
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.fish-card p {
+    color: #98724e;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.fish-card.selected::after {
+    content: "✓";
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    width: 23px;
+    height: 23px;
+    display: grid;
+    place-items: center;
+    background: #078c80;
+    color: white;
+    border-radius: 50%;
+}
+
+.market-floor {
+    display: flex;
+    justify-content: space-around;
+    font-size: 30px;
+    padding: 24px;
+}
+
+/* MARKET INFORMATION */
+
+.market-info {
+    max-width: 900px;
+    margin: 25px auto 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.market-info div {
+    background: #eaf6f2;
+    color: #247267;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* SELECTION PANEL */
+
+.selection-panel {
+    max-width: 900px;
+    margin: 35px auto 0;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #073b5010;
+    border: 1px solid #e8eeee;
+}
+
+.selection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.selection-heading > div > span {
+    color: #ed7842;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.selection-heading h3 {
+    font-size: 21px;
+    color: #073b50;
+}
+
+.selection-count {
+    background: #e6f5f1;
+    color: #087d70;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-weight: 900;
+}
+
+.selected-fish {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+    color: #82979b;
+    font-size: 14px;
+}
+
+.selected-item {
+    background: #eaf6f2;
+    color: #087d70;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.clear-selection {
+    background: transparent;
+    border: 1px solid #e4a08b;
+    color: #c96548;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.price-note {
+    font-size: 12px;
+    color: #8a9da1;
+    margin-top: 15px;
+}
+
+/* FOOD MENU */
+
+.food-menu {
+    background: #eaf7f6;
+    padding: 75px 7%;
+}
+
+.section-heading { text-align: center; }
+
+.category-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 35px 0 45px;
+}
+
+.category-nav a {
+    background: white;
+    padding: 10px 19px;
+    border-radius: 25px;
+    color: #087d85;
+    font-size: 13px;
+    font-weight: 800;
+    transition: .2s;
+}
+
+.category-nav a:hover {
+    background: #087d85;
+    color: white;
+}
+
+.food-category {
+    max-width: 1050px;
+    margin: 0 auto 40px;
+    scroll-margin-top: 100px;
+}
+
+.food-category h3 {
+    color: #073b50;
+    font-size: 23px;
+    margin-bottom: 18px;
+    padding-right: 13px;
+    border-right: 5px solid #ed7842;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.food-item {
+    background: white;
+    padding: 17px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 4px 14px #073b5008;
+    transition: .2s;
+}
+
+.food-item:hover {
+    transform: translateX(-4px);
+    color: #ed7842;
+}
+
+.daily-price {
+    max-width: 650px;
+    margin: 30px auto 0;
+    background: #fff1d5;
+    color: #996222;
+    text-align: center;
+    padding: 17px;
+    border-radius: 13px;
+    font-weight: 900;
+}
+
+/* CONTACT */
+
+.contact-section {
+    text-align: center;
+    padding: 75px 7%;
+    background: #fffaf0;
+}
+
+.contact-section > span {
+    color: #ed7842;
+    font-weight: 900;
+}
+
+.contact-section h2 {
+    color: #073b50;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.address {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2;
+    color: #71888e;
+}
+
+.service-cards {
+    max-width: 950px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.service-card {
+    background: #eaf6f2;
+    border-radius: 16px;
+    padding: 25px 12px;
+    font-size: 32px;
+}
+
+.service-card h3 {
+    font-size: 16px;
+    color: #073b50;
+    margin: 10px 0;
+}
+
+.service-card p {
+    font-size: 12px;
+    color: #779096;
+}
+
+.phone-heading {
+    color: #073b50;
+    margin-bottom: 15px;
+}
+
+.phone-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.phone-list a {
+    direction: ltr;
+    background: #073b50;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.no-whatsapp {
+    color: #8b9b9f;
+    font-size: 12px;
+    margin-top: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #063b50;
+    color: white;
+    padding: 40px 15px;
+}
+
+.footer-brand {
+    font-size: 27px;
+    font-weight: 900;
+}
+
+footer p { color: #b8d8df; margin: 8px 0 18px; }
+
+footer a {
+    display: block;
+    color: #ffbd80;
+    margin-bottom: 15px;
+}
+
+footer small { color: #8cb5bf; }
+
+/* RESPONSIVE */
+
+@media(max-width: 750px) {
+    .menu-nav {
+        padding: 0 4%;
+        height: 68px;
+    }
+
+    .menu-nav nav { display: none; }
+
+    .brand { font-size: 19px; }
+    .nav-market { font-size: 12px; padding: 9px 13px; }
+
+    .market { padding: 50px 4%; }
+
+    .fish-crates {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+    }
+
+    .food-grid { grid-template-columns: repeat(2, 1fr); }
+
+    .market-sign { font-size: 19px; }
+
+    .service-cards { grid-template-columns: 1fr; }
+
+    .contact-section h2 { font-size: 26px; }
+}
+
+@media(max-width: 400px) {
+    .food-grid { grid-template-columns: 1fr; }
+
+    .fish-card { padding: 13px 5px; }
+
+    .market-stalls { padding: 15px 12px 0; }
+}

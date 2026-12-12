@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#073b50">
+    <title>منيو زايد بحري | سوق السمك</title>
+    <link rel="stylesheet" href="menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="menu-nav">
+    <a href="index.html" class="brand">🐟 زايد بحري</a>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="#market">سوق السمك</a>
+        <a href="#sandwiches">السندوتشات</a>
+        <a href="#contact">اتصل بنا</a>
+    </nav>
+    <a href="#market" class="nav-market">ادخل السوق 🐠</a>
+</header>
+
+<!-- مقدمة المنيو -->
+<section class="menu-hero">
+    <div class="hero-bubbles">○　°　○　°　○</div>
+    <span>🌊 رحلتك البحرية بدأت</span>
+    <h1>اختار مزاجك<br><strong>والبحر علينا!</strong></h1>
+    <p>من خيرات البحر لأحلى سفرة.. اختار اللي نفسك فيه</p>
+    <a href="#market" class="market-button">⚓ تجول في سوق السمك</a>
+    <div class="hero-wave"></div>
+</section>
+
+<!-- سوق السمك -->
+<section class="market" id="market">
+    <div class="market-title">
+        <span>⚓ أهلاً بيك يا صياد</span>
+        <h2>سوق زايد بحري</h2>
+        <p>اتجول بين صناديق السمك واختار صيدتك بنفسك!</p>
+    </div>
+
+    <div class="market-scene">
+        <div class="market-sky">
+            <div class="market-sun"></div>
+            <div class="market-cloud cloud-a"></div>
+            <div class="market-cloud cloud-b"></div>
+            <div class="market-boat">⛵</div>
+        </div>
+
+        <div class="market-sign">🐟 سوق السمك الطازة 🦐</div>
+
+        <div class="market-stalls">
+            <div class="stall-decoration">🪝　🕸️　🪣</div>
+
+            <div class="fish-crates" id="fishGrid">
+                <!-- الأصناف ينشئها JavaScript -->
+            </div>
+
+            <div class="market-floor">
+                <span>🌊</span>
+                <span>⚓</span>
+                <span>🐚</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="market-info">
+        <div>🐟 اختار نوع السمك اللي بتحبه</div>
+        <div>⚖️ حدد الكمية عند التواصل</div>
+        <div>💰 الأسعار حسب سعر اليوم</div>
+    </div>
+
+    <div class="selection-panel">
+        <div class="selection-heading">
+            <div>
+                <span>🧺 سلتك البحرية</span>
+                <h3>اختياراتك من السوق</h3>
+            </div>
+            <span class="selection-count" id="selectionCount">0</span>
+        </div>
+
+        <div id="selectedFish" class="selected-fish">
+            لسه مفيش اختيارات.. اختار سمكتك من السوق!
+        </div>
+
+        <button class="clear-selection" id="clearSelection">
+            مسح الاختيارات
+        </button>
+        <p class="price-note">السعر والوزن يتم تأكيدهما بالاتصال بالمطعم.</p>
+    </div>
+</section>
+
+<!-- أقسام المنيو -->
+<section class="food-menu" id="sandwiches">
+    <div class="section-heading">
+        <span>🍽️ اختيارات من البحر</span>
+        <h2>منيو زايد بحري</h2>
+        <p>كل اللي بتحبه في مكان واحد</p>
+    </div>
+
+    <div class="category-nav">
+        <a href="#sandwiches">السندوتشات</a>
+        <a href="#casseroles">الطواجن</a>
+        <a href="#meals">الصواني والوجبات</a>
+        <a href="#salads">السلطات</a>
+        <a href="#drinks">المشروبات</a>
+    </div>
+
+    <div class="food-category">
+        <h3>🥪 السندوتشات</h3>
+        <div class="food-grid">
+            <div class="food-item">جمبري مقلي كبير</div>
+            <div class="food-item">جمبري إسبيشيال</div>
+            <div class="food-item">جمبري مقلي رأس وديل</div>
+            <div class="food-item">جمبري مشوي</div>
+            <div class="food-item">جمبري بانيه</div>
+            <div class="food-item">فليه قشر بياض مقلي</div>
+            <div class="food-item">فيليه مقلي</div>
+            <div class="food-item">فيليه بانيه</div>
+            <div class="food-item">فيليه مشوي</div>
+            <div class="food-item">فيليه شيش مشوي</div>
+            <div class="food-item">سبيط مشوي</div>
+            <div class="food-item">سبيط مقلي</div>
+            <div class="food-item">كيلو بوري مشوي</div>
+            <div class="food-item">كيلو بلطي مقلي</div>
+            <div class="food-item">كيلو كفتة جمبري</div>
+            <div class="food-item">كيلو سلمون شرائح</div>
+        </div>
+    </div>
+
+    <div class="food-category" id="casseroles">
+        <h3>🥘 الطواجن</h3>
+        <div class="food-grid">
+            <div class="food-item">طاجن سي فود بالكريمة</div>
+            <div class="food-item">طاجن جمبري</div>
+            <div class="food-item">طاجن سبيط</div>
+            <div class="food-item">طاجن بطارخ</div>
+            <div class="food-item">طاجن كابوريا</div>
+            <div class="food-item">طاجن جمبري بالصلصة</div>
+            <div class="food-item">طاجن سي فود بالصلصة</div>
+        </div>
+    </div>
+
+    <div class="food-category" id="meals">
+        <h3>🍱 صواني ووجبات</h3>
+        <div class="food-grid">
+            <div class="food-item">صينية سي فود مشكلة</div>
+            <div class="food-item">صينية جمبري مشوي</div>
+            <div class="food-item">صينية سمك مشوي مشكل</div>
+            <div class="food-item">صينية سمك مقلي مشكل</div>
+            <div class="food-item">وجبة سمك (لفرد)</div>
+            <div class="food-item">وجبة سمك (عائلية 4 أفراد)</div>
+            <div class="food-item">وجبة سنجاري</div>
+        </div>
+    </div>
+
+    <div class="food-category" id="salads">
+        <h3>🥗 السلطات</h3>
+        <div class="food-grid">
+            <div class="food-item">طحينة سي فود</div>
+            <div class="food-item">بابا غنوج</div>
+            <div class="food-item">سلطة خضار</div>
+            <div class="food-item">سلطة طماطم بالثوم</div>
+            <div class="food-item">خيار مخلل</div>
+        </div>
+    </div>
+
+    <div class="food-category" id="drinks">
+        <h3>🥤 المشروبات</h3>
+        <div class="food-grid">
+            <div class="food-item">مياه غازية صغير</div>
+            <div class="food-item">مياه غازية كبير</div>
+            <div class="food-item">مشروب غازي</div>
+        </div>
+    </div>
+
+    <div class="daily-price">💰 جميع أسعار الأسماك والأصناف حسب سعر اليوم</div>
+</section>
+
+<!-- التوصيل والتواصل -->
+<section class="contact-section" id="contact">
+    <span>📍 مستنيين زيارتك</span>
+    <h2>اطلب أكلك واستمتع بالبحر!</h2>
+    <p class="address">
+        26 شارع غزة، أمام مستشفى الأمل، متفرع من شارع فوزي رماح، المهندسين
+    </p>
+
+    <div class="service-cards">
+        <div class="service-card">🚚<h3>خدمة توصيل الطلبات</h3><p>اطلب واستمتع بأكلك في مكانك</p></div>
+        <div class="service-card">💳<h3>دفع إنستا باي</h3><p>الدفع متاح عن طريق InstaPay</p></div>
+        <div class="service-card">🐟<h3>سوق السمك</h3><p>اختار السمك اللي بتحبه</p></div>
+    </div>
+
+    <h3 class="phone-heading">📞 اتصل بينا</h3>
+    <div class="phone-list">
+        <a href="tel:01133558483">01133558483</a>
+        <a href="tel:01043885090">01043885090</a>
+        <a href="tel:01043883091">01043883091</a>
+    </div>
+    <p class="no-whatsapp">الاتصال الهاتفي فقط – لا يتوفر واتساب</p>
+</section>
+
+<footer>
+    <div class="footer-brand">🐟 زايد بحري</div>
+    <p>حكايتنا بحرية.. وطعمنا حكاية ❤️</p>
+    <a href="index.html">العودة للرئيسية ↑</a>
+    <small>© 2026 Zayed Bahary</small>
+</footer>
+
+<script src="menu.js"></script>
+</body>
+</html>

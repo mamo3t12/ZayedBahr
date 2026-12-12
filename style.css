@@ -1,0 +1,643 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    color: #123b4b;
+    background: #fffaf0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffaf0;
+    position: relative;
+    z-index: 20;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 25px;
+    font-weight: 900;
+    color: #073c50;
+}
+
+.logo strong {
+    color: #ef7540;
+}
+
+.logo-icon {
+    font-size: 32px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.nav-links a {
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #ef7540;
+}
+
+.nav-button {
+    background: #ef7540;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.nav-button:hover,
+.main-button:hover {
+    background: #d75a2d;
+    transform: translateY(-3px);
+}
+
+.mobile-menu {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    color: #073c50;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    position: relative;
+    overflow: hidden;
+    background: #b9e8ed;
+    display: flex;
+    align-items: center;
+    padding: 55px 8% 125px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    width: 50%;
+    max-width: 560px;
+}
+
+.small-label {
+    display: inline-block;
+    background: rgba(255,255,255,.7);
+    padding: 8px 18px;
+    border-radius: 30px;
+    color: #08748a;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    color: #073c50;
+    font-size: clamp(42px, 5.3vw, 72px);
+    line-height: 1.45;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #ef7540;
+}
+
+.hero-content p {
+    color: #345e6b;
+    font-size: 17px;
+    line-height: 2;
+    max-width: 460px;
+    margin-bottom: 25px;
+}
+
+.main-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    background: #ef7540;
+    color: white;
+    border-radius: 35px;
+    padding: 13px 30px;
+    font-size: 16px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.main-button span {
+    font-size: 22px;
+}
+
+.hero-note {
+    margin-top: 27px;
+    color: #276275;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.hero-note span {
+    margin-left: 6px;
+}
+
+/* CARTOON SKY */
+
+.sun {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #ffce70;
+    top: 65px;
+    right: 17%;
+    box-shadow: 0 0 0 15px rgba(255,206,112,.18);
+}
+
+.cloud {
+    position: absolute;
+    width: 100px;
+    height: 30px;
+    background: rgba(255,255,255,.75);
+    border-radius: 50px;
+}
+
+.cloud::before,
+.cloud::after {
+    content: "";
+    position: absolute;
+    background: inherit;
+    border-radius: 50%;
+}
+
+.cloud::before {
+    width: 45px;
+    height: 45px;
+    top: -20px;
+    right: 20px;
+}
+
+.cloud::after {
+    width: 35px;
+    height: 35px;
+    top: -12px;
+    left: 15px;
+}
+
+.cloud-one {
+    top: 110px;
+    left: 17%;
+}
+
+.cloud-two {
+    top: 210px;
+    left: 42%;
+    transform: scale(.7);
+}
+
+/* SEA SCENE */
+
+.sea-scene {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 260px;
+    background: #168fa6;
+    overflow: hidden;
+}
+
+.wave {
+    position: absolute;
+    width: 130%;
+    height: 100px;
+    border-radius: 48% 52% 0 0;
+    left: -10%;
+}
+
+.wave-back {
+    top: -40px;
+    background: #72cdd0;
+    transform: rotate(-2deg);
+}
+
+.wave-middle {
+    top: 10px;
+    background: #269fb0;
+    transform: rotate(2deg);
+}
+
+.wave-front {
+    top: 75px;
+    background: #08748f;
+    transform: rotate(-1deg);
+}
+
+.fishing-scene {
+    position: absolute;
+    z-index: 4;
+    width: min(430px, 48vw);
+    bottom: 65px;
+    left: 14%;
+    animation: fishing 4s ease-in-out infinite;
+}
+
+.fishing-scene svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@keyframes fishing {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+.floating-fish {
+    position: absolute;
+    z-index: 5;
+    font-size: 32px;
+    animation: swim 5s ease-in-out infinite;
+}
+
+.fish-one {
+    right: 15%;
+    top: 65px;
+}
+
+.fish-two {
+    right: 35%;
+    top: 145px;
+    animation-delay: 1s;
+}
+
+@keyframes swim {
+    0%, 100% {
+        transform: translateX(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateX(-25px) rotate(-8deg);
+    }
+}
+
+.birds {
+    position: absolute;
+    z-index: 3;
+    right: 10%;
+    top: 20px;
+    color: #fff;
+    font-size: 30px;
+}
+
+.scene-caption {
+    position: absolute;
+    z-index: 7;
+    bottom: 20px;
+    right: 8%;
+    background: #fffaf0;
+    padding: 8px 18px;
+    border-radius: 25px;
+    color: #08748f;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 275px;
+    left: 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #276275;
+    font-size: 12px;
+    font-weight: 800;
+    gap: 5px;
+}
+
+.scroll-indicator span {
+    font-size: 25px;
+    animation: arrowDown 1.3s infinite;
+}
+
+@keyframes arrowDown {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(7px);
+    }
+}
+
+/* ABOUT */
+
+.about {
+    padding: 90px 8%;
+    text-align: center;
+    background: #fffaf0;
+}
+
+.section-label {
+    display: inline-block;
+    color: #ef7540;
+    font-weight: 900;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about h2,
+.menu-heading h2 {
+    font-size: 35px;
+    color: #073c50;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #66818a;
+    line-height: 2;
+}
+
+/* MENU */
+
+.menu-section {
+    padding: 75px 8%;
+    background: #eaf7f6;
+    text-align: center;
+}
+
+.menu-heading {
+    margin-bottom: 40px;
+}
+
+.menu-heading p {
+    color: #66818a;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 22px;
+    padding: 35px 20px;
+    box-shadow: 0 8px 25px rgba(8,65,80,.06);
+    transition: .3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(8,65,80,.12);
+}
+
+.menu-card span {
+    display: block;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    color: #073c50;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.menu-card p {
+    color: #78929a;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #063b50;
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.footer-logo {
+    font-size: 27px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #b8d8df;
+    margin-bottom: 20px;
+}
+
+footer > span {
+    color: #8cb5bf;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        padding-right: 6%;
+        padding-left: 6%;
+    }
+
+    .hero-content {
+        width: 55%;
+    }
+
+    .fishing-scene {
+        left: 4%;
+        width: 48vw;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        height: 72px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        right: 0;
+        width: 100%;
+        background: #fffaf0;
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 780px;
+        align-items: flex-start;
+        padding: 55px 7% 0;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .sun {
+        width: 70px;
+        height: 70px;
+        top: 40px;
+        right: 8%;
+    }
+
+    .cloud-one {
+        top: 230px;
+        left: 5%;
+    }
+
+    .cloud-two {
+        top: 320px;
+        left: 60%;
+    }
+
+    .sea-scene {
+        height: 330px;
+    }
+
+    .fishing-scene {
+        width: 340px;
+        max-width: 95%;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 75px;
+        animation: fishingMobile 4s ease-in-out infinite;
+    }
+
+    @keyframes fishingMobile {
+        0%, 100% {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        50% {
+            transform: translateX(-50%) translateY(-7px);
+        }
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+
+    .scene-caption {
+        right: 50%;
+        transform: translateX(50%);
+        bottom: 18px;
+        white-space: nowrap;
+    }
+
+    .floating-fish {
+        font-size: 25px;
+    }
+
+    .fish-one {
+        right: 8%;
+        top: 55px;
+    }
+
+    .fish-two {
+        right: 80%;
+        top: 120px;
+    }
+
+    .about {
+        padding: 65px 7%;
+    }
+
+    .about h2,
+    .menu-heading h2 {
+        font-size: 27px;
+    }
+
+    .menu-section {
+        padding: 60px 6%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .menu-card {
+        padding: 25px 15px;
+    }
+}
